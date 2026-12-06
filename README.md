@@ -26,7 +26,12 @@ Prefer in-app downloads: [Tools → Desktop](https://tools.ai-forall.org/desktop
 
 ## Mobile
 
-- AI-forAll Tools — Coming soon  
-- AI Powered Anti-Virus — Coming soon  
+### AI-forAll Tools — v1.0.10
+
+- [Android (arm debug)](https://github.com/ai-forall-org/apps/raw/main/mobile/tools/AI-forAll.Tools_1.0.10_arm-debug.apk) (~20 MB)
+
+On the phone: download the APK, allow install from the browser if asked, then install.
+
+### AI Powered Anti-Virus — Coming soon
 
 See [Tools → Mobile](https://tools.ai-forall.org/mobile).
