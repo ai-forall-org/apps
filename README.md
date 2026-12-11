@@ -28,7 +28,10 @@ Prefer in-app downloads: [Tools → Desktop](https://tools.ai-forall.org/desktop
 
 ### AI-forAll Tools — v1.0.10
 
-- [Android (universal)](https://github.com/ai-forall-org/apps/raw/main/mobile/tools/AI-forAll.Tools_1.0.10_universal.apk) (~54 MB) — phones, tablets/Note Pad, emulators (`arm64-v8a` + `armeabi-v7a` + `x86` + `x86_64`)
+Prefer [Tools → Mobile](https://tools.ai-forall.org/mobile) (or scan the QR there). The page / `https://tools.ai-forall.org/mobile/apk` picks one APK for the device:
+
+- [Android arm64](https://github.com/ai-forall-org/apps/raw/main/mobile/tools/AI-forAll.Tools_1.0.10_arm64.apk) (~16 MB) — most phones and Note Pads
+- [Android armeabi-v7a](https://github.com/ai-forall-org/apps/raw/main/mobile/tools/AI-forAll.Tools_1.0.10_armeabi-v7a.apk) (~14 MB) — older 32-bit devices
 
 On the device: download the APK, allow install from the browser if asked, then install.
 
