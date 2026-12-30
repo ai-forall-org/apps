@@ -17,10 +17,10 @@ Prefer in-app downloads: [Tools → Desktop](https://tools.ai-forall.org/desktop
 - [Windows](https://github.com/ai-forall-org/apps/raw/main/desktop/media-translate/Media.Translate_0.1.1_x64-setup.exe)
 - [Mac (Apple Silicon)](https://github.com/ai-forall-org/apps/raw/main/desktop/media-translate/Media.Translate_0.1.1_aarch64.dmg)
 
-### AI Powered Anti-Virus — v0.1.2
+### AI Powered Anti-Virus — v0.1.3
 
-- [Windows](https://github.com/ai-forall-org/apps/raw/main/desktop/antivirus/AI.Powered.Anti-Virus_0.1.2_x64-setup.exe)
-- [Mac (Apple Silicon)](https://github.com/ai-forall-org/apps/raw/main/desktop/antivirus/AI.Powered.Anti-Virus_0.1.2_aarch64.dmg)
+- [Windows](https://github.com/ai-forall-org/apps/raw/main/desktop/antivirus/AI.Powered.Anti-Virus_0.1.3_x64-setup.exe)
+- [Mac (Apple Silicon)](https://github.com/ai-forall-org/apps/raw/main/desktop/antivirus/AI.Powered.Anti-Virus_0.1.3_aarch64.dmg)
 
 ---
 
